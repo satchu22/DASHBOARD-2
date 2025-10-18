@@ -1,0 +1,8 @@
+item,stock,reorder_point,lead_time_days
+Widget-A,56,24,5
+Widget-B,6,40,12
+Widget-C,58,25,7
+Gadget-X,16,45,10
+Gadget-Y,94,31,8
+Tool-1,107,45,12
+Tool-2,3,34,13
